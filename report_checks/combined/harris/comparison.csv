@@ -1,0 +1,3 @@
+inputs,frames,reference,evaluation,mean_px,median_px,matches,inliers,width,height
+four,4,297,E3: 15 adjacent points,3.2982230782585114,2.487050175601828,663,460,3026,720
+step30,26,360,"E7: 5 points, 720 to 360",3.0711164963213093,3.0013286727296644,17533,15336,2850,720

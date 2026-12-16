@@ -1,0 +1,5 @@
+*.csv -text
+*.MOV binary
+*.png binary
+*.jpg binary
+report_checks/E3/start.html linguist-vendored

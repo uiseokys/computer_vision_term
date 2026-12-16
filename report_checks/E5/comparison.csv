@@ -1,0 +1,13 @@
+pair,warp,test,inside,intentionally_skipped,original_rule_holes,corrected_rule_holes,first_skipped_output_x,first_skipped_output_y
+0-1,I-nearest,normal,1705416,0,0,0,,
+0-1,I-bilinear,normal,1705416,0,0,0,,
+0-1,I-nearest,controlled_skip,1705416,1,0,1,1625,672
+0-1,I-bilinear,controlled_skip,1705416,1,0,1,1625,672
+1-2,I-nearest,normal,1775297,0,0,0,,
+1-2,I-bilinear,normal,1775297,0,0,0,,
+1-2,I-nearest,controlled_skip,1775297,1,0,1,1621,678
+1-2,I-bilinear,controlled_skip,1775297,1,0,1,1621,678
+2-3,I-nearest,normal,1374860,0,0,0,,
+2-3,I-bilinear,normal,1374860,0,0,0,,
+2-3,I-nearest,controlled_skip,1374860,1,0,1,770,578
+2-3,I-bilinear,controlled_skip,1374860,1,0,1,770,578

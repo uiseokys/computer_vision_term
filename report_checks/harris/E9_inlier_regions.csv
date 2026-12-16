@@ -1,0 +1,5 @@
+region,matches,inliers
+all,664,548
+above_roofline,636,533
+toy_corner,8,0
+building_below_roofline,20,15

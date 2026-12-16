@@ -1,0 +1,15 @@
+item,pair,with_value,without_value,note
+contrast_threshold,0-1,1885,3904,keypoints_frame0
+contrast_threshold,0-1,2278,3948,keypoints_frame1
+contrast_threshold,0-1,323,476,matches
+contrast_threshold,0-1,146,150,inliers
+contrast_threshold,0-1,0.452,0.3151,inlier_ratio
+tie_break,0-1,146,146,inliers_after_refit
+degenerate_check,0-1,143,143,best_consensus
+degenerate_check,0-1,10,12,rejected_samples_per_1000 / their_best_consensus
+tie_break,1-2,166,166,inliers_after_refit
+degenerate_check,1-2,161,161,best_consensus
+degenerate_check,1-2,17,11,rejected_samples_per_1000 / their_best_consensus
+tie_break,2-3,83,83,inliers_after_refit
+degenerate_check,2-3,72,72,best_consensus
+degenerate_check,2-3,19,6,rejected_samples_per_1000 / their_best_consensus

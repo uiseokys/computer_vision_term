@@ -1,0 +1,10 @@
+item,pair,with_value,without_value,note
+tie_break,0-1,147,147,inliers_after_refit
+degenerate_check,0-1,147,147,best_consensus
+degenerate_check,0-1,6,7,rejected_samples_per_1000 / their_best_consensus
+tie_break,1-2,136,136,inliers_after_refit
+degenerate_check,1-2,135,135,best_consensus
+degenerate_check,1-2,11,4,rejected_samples_per_1000 / their_best_consensus
+tie_break,2-3,111,111,inliers_after_refit
+degenerate_check,2-3,111,111,best_consensus
+degenerate_check,2-3,31,10,rejected_samples_per_1000 / their_best_consensus

@@ -1,0 +1,13 @@
+detector,pair,matches,correct,precision,rule
+harris,0-1,210,147,0.7,ransac_inliers_3px
+harris,1-2,211,136,0.6445497630331753,ransac_inliers_3px
+harris,2-3,176,111,0.6306818181818182,ransac_inliers_3px
+harris,1.5x,62,13,0.20967741935483872,known_T_2px
+harris,2x,32,2,0.0625,known_T_2px
+harris,3x,6,1,0.16666666666666666,known_T_2px
+sift,0-1,323,146,0.4520123839009288,ransac_inliers_3px
+sift,1-2,318,166,0.5220125786163522,ransac_inliers_3px
+sift,2-3,217,83,0.3824884792626728,ransac_inliers_3px
+sift,1.5x,183,32,0.17486338797814208,known_T_2px
+sift,2x,435,253,0.5816091954022988,known_T_2px
+sift,3x,206,3,0.014563106796116505,known_T_2px

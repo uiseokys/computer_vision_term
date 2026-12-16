@@ -1,0 +1,3 @@
+reference,first_area_ratio,last_area_ratio,raw_width,raw_height,canvas_pixels,unbounded_frames
+0,1.0,inf,inf,inf,inf,"[2, 3]"
+1,1.8388632064257098,28.772609489363926,12999,5312,69050688,[]
