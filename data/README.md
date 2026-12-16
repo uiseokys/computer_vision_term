@@ -1,8 +1,9 @@
 # 촬영 자료와 프레임 추출
 
-| 입력 | 촬영 조건 | 기본 추출본 | 추출 기록 |
+| 입력 | 촬영 조건 | 추출 사진 | 추출 기록 |
 |---|---|---|---|
 | [Set1.MOV](Set1.MOV) | 제자리 회전 · 774프레임 | [4장](Set1_frames/), 원본 4·297·555·770번 | [summary.json](Set1_frames/summary.json) · [manifest.csv](Set1_frames/manifest.csv) |
+| [Set1.MOV](Set1.MOV) | E7과 26장 조합 검증 | [155장](frames5/), 원본 0~770번에서 5프레임 간격 | [summary.json](frames5/summary.json) · [manifest.csv](frames5/manifest.csv) |
 | [Set2.MOV](Set2.MOV) | 측면 이동 · 827프레임 | [6장](Set2_frames/), 원본 0·150·300·450·600·750번 | [summary.json](Set2_frames/summary.json) · [manifest.csv](Set2_frames/manifest.csv) |
 
 공개용 동영상은 재인코딩 없이 촬영본의 영상 트랙만 복사해 만들었다. GPS 위치 정보와 오디오를 제외했다. 두 파일 모두 원본과 공개본을 OpenCV로 디코딩해 전체 1,601프레임의 픽셀값을 대조했다.
@@ -22,13 +23,13 @@ python3 provided/extract_frames.py data/Set1.MOV -o data/Set1_frames
 python3 provided/extract_frames.py data/Set2.MOV --set 2 --every 150 -o data/Set2_frames
 ```
 
-E7과 26장 조합 검증은 필요할 때 `data/frames5/`를 자동으로 만든다. 수동으로 생성하려면 다음 명령을 쓴다.
+E7과 26장 조합 검증은 `data/frames5/`의 추출본을 사용한다. 사진이 누락되면 제공 스크립트로 다시 추출한다. 직접 추출할 때는 다음 명령을 쓴다.
 
 ```sh
 python3 provided/extract_frames.py data/Set1.MOV --set 1 --every 5 -o data/frames5
 ```
 
-HEVC를 읽을 수 있는 OpenCV 환경에서 실행한다. 환경에 따라 제공 스크립트의 `--ffmpeg` 옵션을 사용할 수 있지만, 재인코딩하면 픽셀과 실험 수치가 달라질 수 있다.
+영상을 다시 읽을 때만 HEVC를 지원하는 OpenCV 환경이 필요하다. 환경에 따라 제공 스크립트의 `--ffmpeg` 옵션을 사용할 수 있지만, 재인코딩하면 픽셀과 실험 수치가 달라질 수 있다.
 
 ## 평가 좌표
 

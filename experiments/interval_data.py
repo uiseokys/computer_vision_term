@@ -21,8 +21,9 @@ def frame_data():
     frames = ROOT / "data" / "frames5"
     summary = frames / "summary.json"
     if not summary.is_file() or not all((frames / f"frame_{i:03d}.jpg").is_file() for i in range(155)):
-        subprocess.run([sys.executable, str(ROOT / "provided" / "extract_frames.py"), str(video),
-                        "--set", "1", "--every", "5", "-o", str(frames)], check=True)
+        subprocess.run([sys.executable, str(ROOT / "provided" / "extract_frames.py"), str(video.relative_to(ROOT)),
+                        "--set", "1", "--every", "5", "-o", str(frames.relative_to(ROOT))],
+                       cwd=ROOT, check=True)
     info = json.loads(summary.read_text())
     ids = info["selection"]["chosen_src_frames"]
     assert ids == list(range(0, info["frames"], 5))
